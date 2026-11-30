@@ -1,0 +1,94 @@
+.gly-module{padding-bottom:26px;--gly-note-sky:#DCEEFB;--gly-note-rose:#FCE7F3;--gly-note-lilac:#EDE9FE;--gly-note-mint:#DCFCE7}
+[data-theme="dark"] .gly-module{--gly-note-sky:var(--ciel);--gly-note-rose:var(--rose);--gly-note-lilac:var(--lav);--gly-note-mint:var(--men)}
+.gly-module .card{animation:none}
+.gly-category{margin-bottom:12px}
+.gly-category .module-title{background:var(--gly-note-sky)}
+.gly-module h2,.gly-phase h3,.gly-topic h3{color:var(--m);font:clamp(1.15rem,3.5vw,1.55rem)/1.4 Pacifico,cursive;margin:0 0 .4rem}
+.gly-summary p,.gly-exercise>.small{margin:.35rem 0 .8rem}
+.gly-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.gly-tabs button{font-weight:700;padding:8px;line-height:1.22;border-color:var(--line)}
+.gly-tabs button[aria-selected=true]{border-color:currentColor;box-shadow:inset 0 -3px currentColor}
+.gly-tab-fiches,.gly-sky{background:var(--ciel);color:var(--m)}
+.gly-tab-molecules,.gly-rose{background:var(--rose);color:var(--ink)}
+.gly-tab-reactions,.gly-lilac{background:var(--lav);color:var(--lav-ink)}
+.gly-tab-qcm,.gly-solar{background:var(--solar);color:var(--solar-ink)}
+.gly-badge{display:inline-block;width:fit-content;max-width:100%;border-radius:100px;padding:.23rem .65rem;font-size:.8rem;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.gly-equation,.gly-reaction-preview{display:flex;flex-wrap:wrap;align-items:center;gap:.28rem .55rem;padding:.7rem .8rem;border:1px solid var(--line);border-radius:13px;background:var(--control);color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+.gly-equation>span,.gly-reaction-preview>span{min-width:0}
+.gly-arrow{font-size:1.25em;color:var(--b);line-height:1}
+.gly-summary>.gly-equation{background:var(--ciel);color:var(--m)}
+.gly-yields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.gly-yields>div{display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:.7rem;border:1px solid var(--line);border-radius:14px;font-size:.9rem}
+.gly-yields strong{font-size:clamp(.92rem,2.3vw,1.15rem)}
+.gly-summary .gly-carbon{margin:0;color:var(--m)}
+.gly-filters{margin:12px 0 20px}
+.gly-filters button[aria-pressed=true]{background:var(--ciel);border-color:var(--b);font-weight:700}
+.gly-phase{margin:16px 0 24px}
+.gly-phase>p{margin:.1rem 0 .6rem}
+.gly-step{margin:8px 0;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow-wrap:anywhere}
+.gly-step summary{cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.65rem;padding:.65rem .85rem;list-style:none}
+.gly-step summary::-webkit-details-marker{display:none}
+.gly-step summary::after{content:'+';grid-column:4;grid-row:1;font-size:1.25rem;color:var(--b)}
+.gly-step[open] summary::after{content:'−'}
+.gly-step-index{display:grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:11px;background:var(--rose);font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.gly-later .gly-step-index{background:var(--lav);color:var(--lav-ink)}
+.gly-step-title{font-weight:700;line-height:1.3;color:var(--m)}
+.gly-step-title small{display:block;margin-top:.2rem;color:var(--muted);font-weight:400}
+.gly-step-body{padding:0 .85rem .85rem}
+.gly-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:12px 0 0}
+.gly-facts dt{color:var(--m);font-weight:700}.gly-facts dd{margin:0}
+.gly-step-body p,.gly-topic p{margin:.6rem 0 0}
+.gly-topics,.gly-fate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gly-topic{margin:0;padding:clamp(16px,3vw,24px)}
+.gly-fate,.gly-clinic,.gly-takeaway{grid-column:1/-1}
+.gly-fate-grid>div{padding:.85rem;background:var(--control);border-radius:14px;border:1px solid var(--line)}
+.gly-fate-grid h4{margin:0;color:var(--m)}
+.gly-fate-grid .gly-equation{margin-top:8px;background:var(--card)}
+.gly-topic ul{display:grid;gap:.75rem;margin:.8rem 0 0;padding-inline-start:1.25rem;line-height:1.7}
+.gly-topic li::marker{color:var(--b)}
+.gly-keyword{color:var(--ink);font-weight:700;padding:.08em .28em;border-radius:.35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.gly-keyword--sky{background:var(--gly-note-sky)}
+.gly-keyword--rose{background:var(--gly-note-rose)}
+.gly-keyword--solar{background:var(--solar)}
+.gly-keyword--lilac{background:var(--gly-note-lilac)}
+.gly-keyword--mint{background:var(--gly-note-mint)}
+.gly-takeaway{background:var(--solar);border-color:var(--solar-line);border-inline-start:4px solid var(--solar-ink);line-height:1.7}
+.gly-takeaway h3{display:flex;align-items:center;gap:.5rem;color:var(--solar-ink)}
+.gly-takeaway h3 svg{flex:none}
+.gly-takeaway p{margin:0}
+.gly-exercise-header{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .85rem;margin:0 0 .65rem}
+.gly-exercise-header h2{margin:0}
+.gly-figure{display:grid;justify-items:center;gap:.5rem;margin:.85rem 0 1rem;padding:.75rem;border:1px solid var(--line);border-radius:17px;background:var(--diagram-bg);text-align:center}
+.gly-figure figcaption{font-size:.85rem;color:var(--muted)}
+.gly-structure{display:block;width:min(100%,270px);height:auto}
+.gly-bonds{fill:none;stroke:var(--diagram-main);stroke-width:1.8;stroke-linecap:round}
+.gly-atoms{fill:var(--diagram-ink);font:700 18px 'Nunito Sans',sans-serif;dominant-baseline:central}
+.gly-phosphate{fill:var(--diagram-blue)}
+.gly-question-stack,.gly-reaction-grid{display:grid;gap:.8rem}
+.gly-reaction-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.gly-choice-group{min-width:0;margin:0;padding:.7rem;border:1px solid var(--line);border-radius:14px}
+.gly-choice-group legend{max-width:100%;padding:0 .25rem;color:var(--m);font-weight:700;overflow-wrap:anywhere}
+.gly-given{background:var(--ciel);color:var(--m);padding:.85rem}.gly-given p{margin:.2rem 0 0}
+.gly-options{display:flex;flex-wrap:wrap;gap:.5rem}
+.gly-options .op{flex:1 1 12rem;line-height:1.3}
+.gly-reaction-grid .op{background:color-mix(in srgb,var(--lav) 42%,var(--control))}
+.gly-options .op:hover,.gly-options .op[aria-pressed=true]{border-color:var(--b);background:var(--ciel)}
+.gly-options .op[aria-pressed=true]{box-shadow:inset 0 -2px var(--b)}
+.gly-options .op:disabled{cursor:default}
+.gly-controls{margin-top:14px}
+.gly-feedback{margin:.8rem 0 0;padding:.75rem;border:1px solid var(--line);border-radius:14px}
+.gly-feedback p{margin:.35rem 0}.gly-feedback .gly-equation{margin:.45rem 0}
+.gly-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media (max-width:640px){
+  .gly-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gly-reaction-grid,.gly-topics,.gly-fate-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+@media (max-width:480px){
+  .gly-yields>div{padding:.4rem;font-size:.78rem}
+  .gly-step summary{grid-template-columns:auto minmax(0,1fr) auto;gap:.35rem .5rem}
+  .gly-step summary::after{grid-column:3}
+  .gly-step summary .gly-badge{grid-column:2;grid-row:2}
+  .gly-facts{grid-template-columns:minmax(0,1fr)}
+}
